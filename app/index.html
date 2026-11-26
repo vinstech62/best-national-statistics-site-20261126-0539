@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DataNusa — Statistik Indonesia</title>
+  <meta name="description" content="Statistik Indonesia dalam satu tempat: penduduk, ekonomi, kerja, harga, kesehatan, pendidikan, dan perbandingan provinsi. Angka nyata beserta sumber dan tahunnya.">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-in">
+      <a class="brand" href="#/">
+        <span class="brand-mark" aria-hidden="true">◈</span>
+        <span class="brand-name">DataNusa</span>
+        <span class="brand-sub">Statistik Indonesia</span>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">☰ Menu</button>
+      <nav class="mainnav" id="mainNav" aria-label="Navigasi utama">
+        <a href="#/" data-route="">Beranda</a>
+        <a href="#/penduduk" data-route="penduduk">Penduduk</a>
+        <a href="#/ekonomi" data-route="ekonomi">Ekonomi</a>
+        <a href="#/kerja" data-route="kerja">Kerja</a>
+        <a href="#/harga" data-route="harga">Harga</a>
+        <a href="#/kesehatan" data-route="kesehatan">Kesehatan</a>
+        <a href="#/pendidikan" data-route="pendidikan">Pendidikan</a>
+        <a href="#/daerah" data-route="daerah">Daerah</a>
+        <a href="#/data" data-route="data">Tabel Data</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="page" class="wrap" tabindex="-1"></main>
+
+  <footer class="sitefoot">
+    <div class="wrap">
+      <p><strong>DataNusa</strong> — situs statistik Indonesia yang disusun independen.
+      Angka diambil dari publikasi resmi Badan Pusat Statistik (BPS), Bank Indonesia,
+      Kementerian Kesehatan, dan APJII; tiap angka mencantumkan sumber dan tahunnya di halaman
+      <a href="#/metodologi">Metodologi &amp; Sumber</a>.</p>
+      <p>Data terakhir diperbarui: November 2026. Situs ini berjalan sepenuhnya dari berkasnya
+      sendiri, tanpa memuat apa pun dari luar.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
